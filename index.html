@@ -77,14 +77,14 @@
         <div class="rank-badge" id="rank-text">-</div>
         
         <div class="rank-table">
-            <div class="rank-row" id="r1"><span>💎 頂級·時空修復者</span> <span>670+</span></div>
-            <div class="rank-row" id="r2"><span>🔥 傳說·通曉古今大宗師</span> <span>600+</span></div>
-            <div class="rank-row" id="r3"><span>📜 殿閣級·翰林學士</span> <span>540+</span></div>
-            <div class="rank-row" id="r4"><span>✍️ 實力派·史官編修</span> <span>480+</span></div>
-            <div class="rank-row" id="r5"><span>🧭 資深·時光旅人</span> <span>420+</span></div>
-            <div class="rank-row" id="r6"><span>🔍 初級·歷史探險家</span> <span>360+</span></div>
-            <div class="rank-row" id="r7"><span>👤 史學路人甲</span> <span>300+</span></div>
-            <div class="rank-row" id="r8"><span>🐣 時空迷路小書童</span> <span><300</span></div>
+            <div class="rank-row" id="r1"><span>💎 清朝穿越者</span> <span>670+</span></div>
+            <div class="rank-row" id="r2"><span>🔥 史學大宗師</span> <span>600+</span></div>
+            <div class="rank-row" id="r3"><span>📜 歷史系教授</span> <span>540+</span></div>
+            <div class="rank-row" id="r4"><span>✍️ 中史科老師</span> <span>480+</span></div>
+            <div class="rank-row" id="r5"><span>🧭 5星星考生</span> <span>420+</span></div>
+            <div class="rank-row" id="r6"><span>🔍 合格線上的學生</span> <span>360+</span></div>
+            <div class="rank-row" id="r7"><span>👤 歷史課打瞌睡專業戶</span> <span>300+</span></div>
+            <div class="rank-row" id="r8"><span>🐣 以為慈禧是男性的人</span> <span><300</span></div>
         </div>
         
         <button class="btn" style="background:var(--success); width:auto; padding:10px 30px; margin-top:10px; font-size:1rem;" onclick="location.reload()">再戰一次</button>
@@ -225,14 +225,14 @@ function finishGame() {
     initParticles();
     animateScore(0, score, 2000);
     
-    let rank = "🐣 時空迷路小書童", activeId = "r8";
-    if (score >= 670) { rank = "💎 頂級·時空修復者"; activeId = "r1"; }
-    else if (score >= 600) { rank = "🔥 傳說·通曉古今大宗師"; activeId = "r2"; }
-    else if (score >= 540) { rank = "📜 殿閣級·翰林學士"; activeId = "r3"; }
-    else if (score >= 480) { rank = "✍️ 實力派·史官編修"; activeId = "r4"; }
-    else if (score >= 420) { rank = "🧭 資深·時光旅人"; activeId = "r5"; }
-    else if (score >= 360) { rank = "🔍 初級·歷史探險家"; activeId = "r6"; }
-    else if (score >= 300) { rank = "👤 史學路人甲"; activeId = "r7"; }
+    let rank = "🐣 以為慈禧是男性的人", activeId = "r8";
+    if (score >= 670) { rank = "💎 清朝穿越者"; activeId = "r1"; }
+    else if (score >= 600) { rank = "🔥 史學大宗師"; activeId = "r2"; }
+    else if (score >= 540) { rank = "📜 歷史系教授"; activeId = "r3"; }
+    else if (score >= 480) { rank = "✍️ 中史科老師"; activeId = "r4"; }
+    else if (score >= 420) { rank = "🧭 5星星考生"; activeId = "r5"; }
+    else if (score >= 360) { rank = "🔍 合格線上的學生"; activeId = "r6"; }
+    else if (score >= 300) { rank = "👤 歷史課打瞌睡專業戶"; activeId = "r7"; }
     
     document.getElementById('rank-text').innerText = rank;
     document.querySelectorAll('.rank-row').forEach(el => el.classList.remove('current-rank'));
