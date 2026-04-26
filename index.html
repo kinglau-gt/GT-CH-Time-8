@@ -83,7 +83,7 @@
             <div class="rank-row" id="r4"><span>✍️ 中史科老師</span> <span>480+</span></div>
             <div class="rank-row" id="r5"><span>🧭 5星星考生</span> <span>420+</span></div>
             <div class="rank-row" id="r6"><span>🔍 合格線上的學生</span> <span>360+</span></div>
-            <div class="rank-row" id="r7"><span>👤 歷史課打瞌睡專業戶</span> <span>300+</span></div>
+            <div class="rank-row" id="r7"><span>👤 歷史課打瞌睡專家</span> <span>300+</span></div>
             <div class="rank-row" id="r8"><span>🐣 以為慈禧是男性的人</span> <span><300</span></div>
         </div>
         
@@ -232,7 +232,7 @@ function finishGame() {
     else if (score >= 480) { rank = "✍️ 中史科老師"; activeId = "r4"; }
     else if (score >= 420) { rank = "🧭 5星星考生"; activeId = "r5"; }
     else if (score >= 360) { rank = "🔍 合格線上的學生"; activeId = "r6"; }
-    else if (score >= 300) { rank = "👤 歷史課打瞌睡專業戶"; activeId = "r7"; }
+    else if (score >= 300) { rank = "👤 歷史課打瞌睡專家"; activeId = "r7"; }
     
     document.getElementById('rank-text').innerText = rank;
     document.querySelectorAll('.rank-row').forEach(el => el.classList.remove('current-rank'));
